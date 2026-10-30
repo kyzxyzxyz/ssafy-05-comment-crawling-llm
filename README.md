@@ -54,12 +54,43 @@ comments/
 
 ## 실행 결과 캡처
 
-> `screenshots/` 폴더에 요구사항별 캡처를 추가하세요.
+### F601 회사명 입력 및 검증
 
-- F601 입력 / 터미널 출력
-- F603 크롤링 진행 상황 스트리밍
-- F605 ~ F607 원본·전처리·증강·통합 결과
-- F610 요약, F611 예외 안내
+입력 화면
+
+![F601 입력](screenshots/F601_input.png)
+
+입력값 없이 검색 → 아무 동작도 하지 않음
+
+![F601 빈 값 제출](screenshots/F601_empty_submit.png)
+
+서버 터미널 출력 — 빈 값 요청은 출력 없이 리다이렉트(302), 입력 시 회사명과 진행 단계 출력
+
+![F601 터미널 출력](screenshots/F601_terminal_output.png)
+
+### F602 DB 스키마 구성 및 마이그레이션
+
+![F602 마이그레이션](screenshots/F602_db_migration.png)
+
+저장된 IQR 임계값 정보
+
+![F602 IQR 정보](screenshots/F602_iqr_info.png)
+
+### F603 회사 검색 및 크롤링 진행 상황 스트리밍 ("삼성" → "삼성전자")
+
+![F603 스트리밍](screenshots/F603_streaming_progress.png)
+
+### F604 ~ F607 댓글 수집 · 전처리 · 증강 · 통합 결과
+
+![F604-F607 결과](screenshots/F604-F607_result_full.png)
+
+### F610 댓글 요약 (심화)
+
+![F610 요약](screenshots/F610_summary.png)
+
+### F611 예외 상황 안내 (심화) — 존재하지 않는 회사 검색
+
+![F611 예외 안내](screenshots/F611_company_not_found.png)
 
 ## 학습 내용
 
