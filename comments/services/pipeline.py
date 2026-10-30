@@ -27,6 +27,10 @@ def run_pipeline(keyword, limit=20):
     except WebDriverException as e:
         yield {"type": "error", "message": f"크롤링 중 브라우저 오류가 발생했습니다: {e.msg}"}
         return
+    except Exception as e:
+        # 드라이버 설치 실패, 네트워크 오류 등 예상하지 못한 예외도 사용자에게 안내한다 (F611)
+        yield {"type": "error", "message": f"크롤링 중 알 수 없는 오류가 발생했습니다: {e}"}
+        return
 
     if not raw_comments:
         yield {"type": "error", "message": f"'{company_name}' 종목의 커뮤니티 댓글이 존재하지 않습니다."}
